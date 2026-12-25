@@ -1,0 +1,139 @@
+# Web Scraping and Book Data Collection Using Python
+
+## 1. Project Overview
+
+This project focuses on collecting book information from a public practice website using Python web scraping techniques.
+
+The project uses Requests and BeautifulSoup to extract book details from the website and Pandas to organize and analyse the collected data.
+
+The extracted information is stored in a CSV file for further analysis.
+
+## 2. Objectives
+
+- Learn the fundamentals of web scraping.
+- Understand HTML structure and webpage navigation.
+- Extract useful information from public webpages.
+- Collect book titles, prices, ratings and availability.
+- Create a custom dataset using Python.
+- Analyse the collected dataset.
+
+## 3. Technologies Used
+
+- Python 3.13
+- Requests
+- BeautifulSoup
+- Pandas
+- CSV
+- Visual Studio Code
+
+## 4. Website Used
+
+Website: https://books.toscrape.com/
+
+Books to Scrape is a practice website designed for learning and testing web scraping techniques.
+
+## 5. Project Structure
+
+```text
+web_scraping/
+│
+├── inspect_html.py
+├── scraper.py
+├── analyze_books.py
+├── books_dataset.csv
+└── README.md
+```
+
+## 6. Project Description
+
+### inspect_html.py
+
+- Connects to the website.
+- Retrieves webpage HTML content.
+- Uses BeautifulSoup to parse HTML.
+- Identifies book containers and their structure.
+
+### scraper.py
+
+- Extracts book titles.
+- Collects book prices.
+- Extracts book ratings.
+- Collects stock availability.
+- Retrieves book webpage links.
+- Navigates through multiple pages.
+- Stores the collected information in a CSV file.
+
+### analyze_books.py
+
+- Reads the scraped CSV dataset.
+- Calculates the total number of books.
+- Calculates the average book price.
+- Identifies the highest and lowest priced books.
+- Calculates average ratings.
+- Analyses rating distribution and availability.
+
+## 7. Installation
+
+Install the required Python libraries using:
+
+```bash
+py -m pip install requests beautifulsoup4 pandas
+```
+
+## 8. How to Run the Project
+
+Run the following commands in the terminal:
+
+```bash
+py inspect_html.py
+```
+
+```bash
+py scraper.py
+```
+
+```bash
+py analyze_books.py
+```
+
+## 9. Dataset Details
+
+The generated dataset is named:
+
+`books_dataset.csv`
+
+It contains the following columns:
+
+- Title
+- Price
+- Rating
+- Availability
+- Book_URL
+
+A total of 1,000 book records were collected successfully.
+
+## 10. Results
+
+The project successfully collected book information from multiple webpages and saved the extracted information into a CSV dataset.
+
+The collected dataset was analysed using Pandas to understand book prices, ratings and availability.
+
+## 11. Learning Outcomes
+
+Through this project, I learned:
+
+- How web scraping works.
+- How to send HTTP requests using Python.
+- How to inspect and parse HTML elements.
+- How to extract information using BeautifulSoup.
+- How to navigate multiple webpages.
+- How to create CSV datasets using Pandas.
+- How to perform basic data analysis.
+
+## 12. Conclusion
+
+This project provided practical experience in web scraping and data collection using Python.
+
+It helped me understand how to extract information from public webpages, organize the collected information into structured datasets and perform basic analysis using Pandas.
+
+The project successfully demonstrates the use of Python libraries for web scraping and dataset creation.
